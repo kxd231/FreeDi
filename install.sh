@@ -220,11 +220,10 @@ if [ ! -d "$KLIPPER_DIR" ] || [ ! -d "$MOONRAKER_DIR" ] || [ ! -d "$MAINSAIL_DIR
         if [ -d "$KIAUH_DIR" ]; then
             echo "KIAUH directory already exists at $KIAUH_DIR. Skipping clone."
         else
-            git clone https://github.com/dw-0/kiauh.git "$KIAUH_DIR"
-            KIAUH_CLONED=true
-            if [ $? -ne 0 ]; then
+            if ! git clone https://github.com/dw-0/kiauh.git "$KIAUH_DIR"; then
                 printf "%b\n" "${RED}Error: Failed to clone KIAUH repository.${RST}"; exit 1
             fi
+            KIAUH_CLONED=true
         fi
     else
         clear
