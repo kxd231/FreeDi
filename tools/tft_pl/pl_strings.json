@@ -1,0 +1,315 @@
+{
+ "_about": "Polish texts for the Q1 Pro screen (replacing Russian). ASCII only: the fonts have no Polish diacritics except o-acute. \\r breaks the line. 'en' is context only; 'pad' (start|end|both) places the padding of a text shorter than the Russian one.",
+ "strings": [
+  {
+   "ru": "ВЫКЛ",
+   "en": "Off",
+   "pl": "WYL"
+  },
+  {
+   "ru": "ВКЛ",
+   "en": "On",
+   "pl": "WL"
+  },
+  {
+   "ru": "возвращение всегоз",
+   "en": "Home all axes",
+   "pl": "Bazowanie osi"
+  },
+  {
+   "ru": "Температура экструдераз",
+   "en": "Extruder temperature",
+   "pl": "Temperatura dyszy"
+  },
+  {
+   "ru": "Температура платформы печатиз",
+   "en": "Print bed temperature",
+   "pl": "Temperatura stolu"
+  },
+  {
+   "ru": "Температура нагревательной камерыз",
+   "en": "Chamber temperature",
+   "pl": "Temperatura komory"
+  },
+  {
+   "ru": "Вентилятор компонента",
+   "en": "Part cooling fan",
+   "pl": "Wentylator wydruku"
+  },
+  {
+   "ru": "Боковой вентилятор",
+   "en": "Side fan",
+   "pl": "Wentylator boczny"
+  },
+  {
+   "ru": "Фильтр-вентиляторр",
+   "en": "Filter fan",
+   "pl": "Wentylator filtra"
+  },
+  {
+   "ru": "Создание",
+   "en": "Generating",
+   "pl": "Tworzenie"
+  },
+  {
+   "ru": "эскиза...",
+   "en": "thumbnail...",
+   "pl": "miniatury..."
+  },
+  {
+   "ru": "Скорость печати",
+   "en": "Print speed",
+   "pl": "Predkosc druku"
+  },
+  {
+   "ru": "Расход",
+   "en": "Flow rate",
+   "pl": "Przeplyw"
+  },
+  {
+   "ru": "Настройка Z-смещения в реальном времени (babystepping)",
+   "en": "Live z-offset adjustment (babystepping)",
+   "pl": "Regulacja offsetu Z na zywo (babystepping)"
+  },
+  {
+   "ru": "Увеличить смещение",
+   "en": "Increase offset",
+   "pl": "Zwieksz offset"
+  },
+  {
+   "ru": "Уменьшить смещение",
+   "en": "Decrease offset",
+   "pl": "Zmniejsz offset"
+  },
+  {
+   "ru": "Последняя настройка:",
+   "en": "Last adjustment:",
+   "pl": "Ostatnia korekta:"
+  },
+  {
+   "ru": "Отменить печать",
+   "en": "Cancel print job",
+   "pl": "Anuluj wydruk"
+  },
+  {
+   "ru": "Вы уверены?",
+   "en": "Are you sure?",
+   "pl": "Na pewno?"
+  },
+  {
+   "ru": "Нет",
+   "en": "No",
+   "pl": "Nie"
+  },
+  {
+   "ru": "Да",
+   "en": "Yes",
+   "pl": "Tak"
+  },
+  {
+   "ru": "Загрузить",
+   "en": "Load",
+   "pl": "Zaladuj"
+  },
+  {
+   "ru": "Выгрузить",
+   "en": "Unload",
+   "pl": "Wyladuj"
+  },
+  {
+   "ru": "Печать снова",
+   "en": "Reprint",
+   "pl": "Powtorz"
+  },
+  {
+   "ru": "Сохр. смещ. Z",
+   "en": "Save z-offset",
+   "pl": "Zapisz offset"
+  },
+  {
+   "ru": "Печать завершена!",
+   "en": "Print \\rcompleted!",
+   "pl": "Wydruk \\rzakonczony!"
+  },
+  {
+   "ru": "Печать не \\rудалась!",
+   "en": "Print \\rfailed!",
+   "pl": "Wydruk \\rnieudany!"
+  },
+  {
+   "ru": "Сохранить смещение Z",
+   "en": "Save z-offset",
+   "pl": "Zapisz offset Z"
+  },
+  {
+   "ru": "Это перезапустит Klipper.",
+   "en": "This will restart Klipper.",
+   "pl": "To zrestartuje Klippera."
+  },
+  {
+   "ru": "Klipper перезагружается...",
+   "en": "Klipper is restarting...",
+   "pl": "Restart Klippera..."
+  },
+  {
+   "ru": "Прошивка перезагружается...",
+   "en": "Firmware is restarting...",
+   "pl": "Restart firmware..."
+  },
+  {
+   "ru": "Датчик нити",
+   "en": "Filament sensor",
+   "pl": "Czujnik filamentu"
+  },
+  {
+   "ru": "Язык",
+   "en": "Language",
+   "pl": "Jezyk"
+  },
+  {
+   "ru": "Выключение системы",
+   "en": "System shutdown",
+   "pl": "Wylaczenie systemu"
+  },
+  {
+   "ru": "Перезагрузка Klipper",
+   "en": "Klipper restart",
+   "pl": "Restart Klippera"
+  },
+  {
+   "ru": "Перезагрузка прошивки",
+   "en": "Firmware restart",
+   "pl": "Restart firmware"
+  },
+  {
+   "ru": "Перезагрузка системы",
+   "en": "System restart",
+   "pl": "Restart systemu"
+  },
+  {
+   "ru": "Следующая страница",
+   "en": "Next page",
+   "pl": "Nastepna strona"
+  },
+  {
+   "ru": "Настройки",
+   "en": "Settings",
+   "pl": "Ustawienia"
+  },
+  {
+   "ru": "Предыдущая страница",
+   "en": "Previous page",
+   "pl": "Poprzednia strona"
+  },
+  {
+   "ru": "Яркость экрана",
+   "en": "Screen brightness",
+   "pl": "Jasnosc ekranu"
+  },
+  {
+   "ru": "Уменьшить яркость экрана",
+   "en": "Dim screen",
+   "pl": "Przyciemnij ekran"
+  },
+  {
+   "ru": "Уменьшенная яркость",
+   "en": "Dimmed brightness",
+   "pl": "Jasnosc przygaszona"
+  },
+  {
+   "ru": "Задержка затемнения (мин)",
+   "en": "Dim delay (min)",
+   "pl": "Przyciemnij po (min)"
+  },
+  {
+   "ru": "Сохранить",
+   "en": "Save",
+   "pl": "Zapisz"
+  },
+  {
+   "ru": "Заставка экрана",
+   "en": "Screen saver",
+   "pl": "Wygaszacz"
+  },
+  {
+   "ru": "Задержка",
+   "en": "Delay",
+   "pl": "Czas"
+  },
+  {
+   "ru": "Акустическая обратная связь",
+   "en": "Acoustic feedback",
+   "pl": "Sygnaly dzwiekowe"
+  },
+  {
+   "ru": "Модель принтера",
+   "en": "Printer model",
+   "pl": "Model drukarki"
+  },
+  {
+   "ru": "Заводские настройки",
+   "en": "Factory defaults",
+   "pl": "Ustawienia fabryczne"
+  },
+  {
+   "ru": "Сброс",
+   "en": "Reset",
+   "pl": "Reset"
+  },
+  {
+   "ru": "Ручное измерение",
+   "en": "Manual measurement",
+   "pl": "Pomiar reczny"
+  },
+  {
+   "ru": "Отмена",
+   "en": "Abort",
+   "pl": "Anuluj"
+  },
+  {
+   "ru": "Принять",
+   "en": "Accept",
+   "pl": "Zapisz"
+  },
+  {
+   "ru": "позиция z",
+   "en": "z-position",
+   "pl": "pozycja z"
+  },
+  {
+   "ru": "Система перезагружается...",
+   "en": "System is restarting...",
+   "pl": "Restart systemu..."
+  },
+  {
+   "ru": "Система перезагружается.",
+   "en": "System is rebooting.",
+   "pl": "System sie restartuje."
+  },
+  {
+   "ru": "Пожалуйста, подождите...",
+   "en": "Please wait...",
+   "pl": "Prosze czekac..."
+  },
+  {
+   "ru": "Система выключается.",
+   "en": "System shutting down.",
+   "pl": "System sie wylacza."
+  },
+  {
+   "ru": "Вы можете безопасно выключить её через",
+   "en": "You can safely switch it off in",
+   "pl": "Mozna bezpiecznie wylaczyc za"
+  },
+  {
+   "ru": " секунд",
+   "en": "",
+   "pl": " sek."
+  },
+  {
+   "ru": "Русский",
+   "en": "",
+   "pl": "Polski"
+  }
+ ]
+}
