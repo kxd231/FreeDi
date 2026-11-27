@@ -721,44 +721,11 @@ sudo systemctl enable FreeDi.service
 echo "FreeDi.service enabled to start at boot!"
 
 ################################################################################
-# CONFIGURE AUTOFLASHER SERVICE
+# HID-FLASH
 ################################################################################
 
-echo "Installing AutoFlasher.service..."
-if [ ! -f "${FREEDI_DIR}/helpers/AutoFlasher.service" ]; then
-    printf "%b\n" "${RED}Error: Source file ${FREEDI_DIR}/helpers/AutoFlasher.service does not exist. Aborting.${RST}"; exit 1
-fi
-sudo cp "${FREEDI_DIR}/helpers/AutoFlasher.service" /etc/systemd/system/AutoFlasher.service
-if [ $? -ne 0 ]; then
-    printf "%b\n" "${RED}Error: Failed to copy AutoFlasher.service to /etc/systemd/system/. Aborting.${RST}"; exit 1
-fi
-echo "AutoFlasher.service installed!"
-
-# Setting current user in AutoFlasher.service
-echo "Setting user to $USER_NAME in AutoFlasher.service"
-
-if [ ! -f "/etc/systemd/system/AutoFlasher.service" ]; then
-    printf "%b\n" "${RED}Error: File /etc/systemd/system/AutoFlasher.service does not exist. Aborting.${RST}"; exit 1
-fi
-sudo sed -i "s/{{USER}}/${USER_NAME}/g" /etc/systemd/system/AutoFlasher.service
-if [ $? -ne 0 ]; then
-    printf "%b\n" "${RED}Error: Failed to replace user in /etc/systemd/system/AutoFlasher.service. Aborting.${RST}"; exit 1
-fi
-
-
-# Make the script executable
-if [ ! -f "${FREEDI_DIR}/helpers/klipper_auto_flasher.sh" ]; then
-    printf "%b\n" "${RED}Error: File ${FREEDI_DIR}/helpers/klipper_auto_flasher.sh does not exist. Aborting.${RST}"; exit 1
-fi
-chmod +x "${FREEDI_DIR}/helpers/klipper_auto_flasher.sh"
-if [ $? -ne 0 ]; then
-    printf "%b\n" "${RED}Error: Failed to set executable permission for klipper_auto_flasher.sh. Aborting.${RST}"; exit 1
-fi
-
-# Enable AutoFlasher.service to start at boot
-echo "Enabling AutoFlasher.service to start at boot..."
-sudo systemctl enable AutoFlasher.service
-echo "AutoFlasher.service enabled to start at boot!"
+# AutoFlasher.service is not installed: klipper_auto_flasher.sh uses stale paths
+# and would flash the wrong firmware (#577).
 
 # Make hid-flash executable
 echo "Making hid-flash executable..."
@@ -770,7 +737,6 @@ if [ $? -ne 0 ]; then
     printf "%b\n" "${RED}Error: Failed to set executable permission for hid-flash. Aborting.${RST}"; exit 1
 fi
 
-echo "AutoFlasher.service installed!"
 ################################################################################
 # FINALIZE INSTALLATION
 ################################################################################
