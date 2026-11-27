@@ -557,8 +557,9 @@ if [ -f "${MOONRAKER_CONF}" ]; then
 [update_manager FreeDi]
 type: git_repo
 path: ~/FreeDi
-channel: stable
-origin: https://github.com/Phil1988/FreeDi
+channel: dev
+origin: https://github.com/kxd231/FreeDi
+primary_branch: q1pro
 virtualenv: ~/klippy-env
 requirements: requirements.txt
 managed_services: FreeDi
